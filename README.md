@@ -143,7 +143,7 @@ ICE WIND DALE 2 ORIGINAL
 https://github.com/Spellhold-Studios/Almateria-IWD2-Fixpack/
 
 
-Icewind dale 2 EE
+Icewind dale 2 EE ( NO INSTALAR DDRAW FIX ANTIGUO ESTE YA TIENE )
 
 https://github.com/RedChimera/IWD2EE
 
