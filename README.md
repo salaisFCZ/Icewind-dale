@@ -158,3 +158,5 @@ https://www.gibberlings3.net/mods/tweaks/tweaks/
 PARCHE ESPAÑOL EN NO OFICIAL
 
 TERMINAR CON IWD2EE Mod Compatibility Patch.
+
+https://www.abandonsocios.org/index.php?topic=14023.0
