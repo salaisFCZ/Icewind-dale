@@ -137,10 +137,20 @@ https://github.com/Gibberlings3/SwordCoastStratagems  O https://www.morpheus-mar
 
 
 ------------------------------------------------------------------------------------------------------
+
+ICE WIND DALE 2 ORIGINAL 
+
+https://github.com/Spellhold-Studios/Almateria-IWD2-Fixpack/
+
+
 Icewind dale 2 EE
 
 https://github.com/RedChimera/IWD2EE
 
-https://github.com/Spellhold-Studios/Almateria-IWD2-Fixpack/
+https://github.com/Pocket-Plane-Group/iwd2_bonus_merchant/releases
 
 https://www.gibberlings3.net/files/file/723-iwd2-npc-project/
+
+https://github.com/Spellhold-Studios/Icewind-Dale-Graphical-Overhaul
+
+https://www.gibberlings3.net/mods/tweaks/tweaks/
