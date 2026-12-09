@@ -154,3 +154,5 @@ https://www.gibberlings3.net/files/file/723-iwd2-npc-project/
 https://github.com/Spellhold-Studios/Icewind-Dale-Graphical-Overhaul
 
 https://www.gibberlings3.net/mods/tweaks/tweaks/
+
+TERMINAR CON IWD2EE Mod Compatibility Patch.
