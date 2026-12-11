@@ -155,6 +155,8 @@ https://github.com/Spellhold-Studios/Icewind-Dale-Graphical-Overhaul
 
 https://www.gibberlings3.net/mods/tweaks/tweaks/
 
+https://github.com/WillScarlettOhara/IWD2EE/releases 
+
 PARCHE ESPAÑOL EN NO OFICIAL
 
 TERMINAR CON IWD2EE Mod Compatibility Patch.
